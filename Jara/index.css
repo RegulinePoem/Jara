@@ -1,0 +1,37 @@
+:root{
+    --color-uno: #ec3c52;
+    --color-dos: #506EE5;
+    --color-tres: #7037CD;
+    --color-cuatro: #651F71;
+    --color-cinco: #1D0C20;
+}
+
+.color1{
+    height: 100px;
+    width: 500px;
+    background-color: var(--color-uno);
+}
+
+.color2{
+    height: 100px;
+    width: 500px;
+    background-color: var(--color-dos);
+}
+
+.color3{
+    height: 100px;
+    width: 500px;
+    background-color: var(--color-tres);
+}
+
+.color4{
+    width: 500px;
+    height: 100px;
+    background-color: var(--color-cuatro);
+}
+
+.color5{
+    width: 500px;
+    height: 100px;
+    background-color: var(--color-cinco);
+}
